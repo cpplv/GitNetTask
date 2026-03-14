@@ -74,6 +74,27 @@
             this.groupBox1.TabIndex = 3;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Andrejs Liepiņš";
+
+            // groupBox Jaloliddin
+            // 
+            this.groupBoxKholmatov.Controls.Add(this.buttonKholmatov);
+            this.groupBoxKholmatov.Location = new System.Drawing.Point(12, 90);
+            this.groupBoxKholmatov.Name = "groupBoxKholmatov";
+            this.groupBoxKholmatov.Size = new System.Drawing.Size(200, 53);
+            this.groupBoxKholmatov.TabIndex = 4;
+            this.groupBoxKholmatov.TabStop = false;
+            this.groupBoxKholmatov.Text = "Jaloliddin Kholmatov";
+            // 
+            // button Jaloliddin
+            // 
+            this.buttonKholmatov.Location = new System.Drawing.Point(6, 19);
+            this.buttonKholmatov.Name = "buttonKholmatov";
+            this.buttonKholmatov.Size = new System.Drawing.Size(75, 23);
+            this.buttonKholmatov.TabIndex = 0;
+            this.buttonKholmatov.Text = "y=tan(x)";
+            this.buttonKholmatov.UseVisualStyleBackColor = true;
+            this.buttonKholmatov.Click += new System.EventHandler(this.buttonKholmatov_Click);
+
             // 
             // Form1
             // 
