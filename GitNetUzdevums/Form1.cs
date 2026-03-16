@@ -77,5 +77,37 @@ namespace WindowsFormsApplication_15
                 x += step;
             }
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            double m = 30;
+            int xc = pictureBox1.Width / 2;
+            int yc = pictureBox1.Height / 2;
+            int xe, ye;
+            double x, y;
+            double step = 0.005;
+            Graphics G = pictureBox1.CreateGraphics();
+            G.Clear(Color.White);
+            Pen axesPen = new Pen(Color.Silver);
+            G.DrawLine(axesPen, 10, yc, 2 * xc - 10, yc); // axis
+            G.DrawLine(axesPen, xc, 10, xc, 2 * yc - 10); 
+
+            Pen myPen = new Pen(Color.Blue, 2);
+            x = -Math.PI;
+
+            while (x < Math.PI)
+            {
+                try
+                {
+                    y = 1 - Math.Cos(x);
+
+                    xe = (int)(xc + m * x);
+                    ye = (int)(yc - m * y);
+                    G.DrawEllipse(myPen, xe, ye, 1, 1);
+                }
+                catch { }
+                x += step;
+            }
+        }
     }
 }
